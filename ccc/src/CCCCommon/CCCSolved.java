@@ -6,7 +6,7 @@ import java.io.IOException;
 public abstract class CCCSolved{
 	public String filePath;
 	public BufferedReader fileBufferReader;
-	public final String RESOURCE_FOLDER = "src/Resources/";
+	public final String RESOURCE_FOLDER = "ccc\\src\\Resources\\";
 
 	// Abstract method to solve the problem
 	public abstract int solveProblem();
@@ -30,8 +30,4 @@ public abstract class CCCSolved{
 	    System.out.println("Time taken: " + time + "ms");
 	    System.out.println(getClass().getPackage().getName() + " " + getClass().getSimpleName() + " Answer: " + answer);
 	}
-    public int solveProblem(BufferedReader reader) throws IOException {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'solveProblem'");
-    }
 }
